@@ -1,6 +1,6 @@
 :root {
-  --color: #1f4e8c;
-  --fondo: #f4f6f8;
+  --color: #8c1f74;
+  --fondo: #a3d124;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: "Open Sans", Arial, sans-serif; background: var(--fondo); color: #1f2937; }
